@@ -1,35 +1,30 @@
-# 🎓 Akıllı Eğitim Takvimi ve Otomasyon Sistemi
+# 🎓 Yalova CV Sistemi
 
-**Kurum:** Yalova Üniversitesi, Çınarcık MYO
-**Bölüm:** Kurumsal Bilişim Uzmanlığı
-**Geliştirici:** Gökhan Onmaz
+Laravel kullanılarak geliştirilmiş, kullanıcıların bilgilerini girip istedikleri temayı seçerek saniyeler içinde otomatik olarak profesyonel özgeçmiş (CV) oluşturabilecekleri web tabanlı bir platformdur.
 
-## 📌 Proje Hakkında
-Bu proje, üniversitelerin standart ders ve sınav programı PDF'lerini (özellikle dikey/yatay birleştirilmiş hücrelere sahip karmaşık tabloları) analiz ederek öğretim görevlileri için akıllı bir otomasyon sistemine dönüştüren web tabanlı bir Python uygulamasıdır. 
+## 🌟 Özellikler
 
-Sistem; manuel veri girişini en aza indirir, hocaların programlarını otomatik ayıklar, derslik doluluklarını analiz eder ve olası program çakışmalarını önceden tespit ederek eğitim yönetimini dijitalleştirir.
+- **Kullanıcı Paneli:** Güvenli kayıt ve giriş sistemi (Authentication).
+- **Dinamik Veri Girişi:** Kişisel bilgiler, eğitim geçmişi, iş tecrübeleri ve yeteneklerin kolayca sisteme kaydedilmesi.
+- **Tema Seçimi:** Kullanıcıların zevkine veya başvurdukları sektöre uygun farklı görsel şablonlar (temalar) arasından seçim yapabilmesi.
+- **Otomatik CV Üretimi:** Girilen verilerin anında seçilen temaya entegre edilerek hazır bir CV formatına dönüştürülmesi.
 
-## ✨ Öne Çıkan Özellikler (Nasıl Çalışır?)
+## 🛠️ Kullanılan Teknolojiler
 
-* 🧠 **Akıllı Metin ve İsim Toleransı (Fuzzy Matching):** Sisteme giriş yaparken veya PDF okunurken harf hataları (örn: "halil arsan") veya Türkçe karakter eksiklikleri yapay zeka mantığıyla (`difflib`) tolere edilir ve doğru hocayla %100 eşleştirilir.
-* 📄 **Gelişmiş PDF Çözümleyici (Parser):** PDF içindeki görünmez/beyaz yazıları, dikey birleştirilmiş uzun blok ders hücrelerini okuyabilir. Tablolardaki gün başlıklarını dinamik bularak sayfa yapısı değişse bile kusursuz veri çeker.
-* 🚨 **Çakışma (Conflict) Algoritması:** Aynı hoca için aynı gün ve saatte birden fazla ders veya sınav girildiğinde sistem anında "⚠️ ÇAKIŞMA" uyarısı verir. Dersler ve sınavlar kendi içinde izole edilerek mantıksız uyarıların önüne geçilmiştir.
-* 👑 **Yönetici (Admin) Dashboard'u:** Belirli hocalar (Örn: Halil ARSLAN) sisteme girdiğinde özel bir panel açılır. Bu panelden anlık olarak hangi dersliğin boş/dolu olduğu görülebilir ve tüm okulun programı yönetilebilir.
-* ✏️ **Dinamik Kart İçi Düzenleme:** Takvimdeki herhangi bir dersin altındaki "Düzenle" butonuna basıldığında, yeni sayfa açmadan doğrudan kartın içinde saat, sınıf ve ders adı değiştirilebilir.
+- **Backend:** Laravel (PHP)
+- **Frontend:** Laravel Blade, HTML/CSS, JavaScript
+- **Veritabanı:** MySQL / PostgreSQL
+- **Yayınlama (Deployment):** Render
 
----
+## ⚙️ Kurulum ve Çalıştırma (Yerel Ortam)
 
-## 🚀 Kurulum Talimatları
+Projeyi bilgisayarınızda çalıştırmak için aşağıdaki komutları sırayla terminalinizde çalıştırın:
 
-Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları sırasıyla uygulayınız. Sisteminizde Python (3.7+) yüklü olmalıdır.
-
-### 1. Gerekli Kütüphanelerin Yüklenmesi
-Proje dizininde bir terminal (veya komut istemcisi/PowerShell) açın ve sistemin çalışması için gereken dış kütüphaneleri indirin:
-
+git clone [https://github.com/EchoofWukong/yalova-cv-sistemi.git](https://github.com/EchoofWukong/yalova-cv-sistemi.git)
 ```bash
-pip install streamlit pdfplumber
-
-
-### start 
-
-streamlit run app.py
+cd yalova-cv-sistemi
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan serve
