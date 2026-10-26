@@ -1,30 +1,24 @@
-# 🎓 Yalova CV Sistemi
+# 📅 Akıllı Eğitim Takvimi
 
-Laravel kullanılarak geliştirilmiş, kullanıcıların bilgilerini girip istedikleri temayı seçerek saniyeler içinde otomatik olarak profesyonel özgeçmiş (CV) oluşturabilecekleri web tabanlı bir platformdur.
+Python ve Pandas kullanılarak üniversite hocaları ve fakülte yönetimi için geliştirilmiş akademik planlama ve otomasyon sistemidir. Dersliklerin ve öğrencilerin durumunu karmaşıklıktan uzak, düzenli bir yapıda takip etmeyi sağlar.
 
 ## 🌟 Özellikler
 
-- **Kullanıcı Paneli:** Güvenli kayıt ve giriş sistemi (Authentication).
-- **Dinamik Veri Girişi:** Kişisel bilgiler, eğitim geçmişi, iş tecrübeleri ve yeteneklerin kolayca sisteme kaydedilmesi.
-- **Tema Seçimi:** Kullanıcıların zevkine veya başvurdukları sektöre uygun farklı görsel şablonlar (temalar) arasından seçim yapabilmesi.
-- **Otomatik CV Üretimi:** Girilen verilerin anında seçilen temaya entegre edilerek hazır bir CV formatına dönüştürülmesi.
+- **Sınıf Doluluk Kontrolü:** Hangi sınıfın veya amfinin o an boş ya da dolu olduğunun hızlıca takip edilebilmesi.
+- **Öğrenci-Masa Otomasyonu:** Sınıf içi yerleşim planı çıkarılarak hangi öğrencinin hangi masada/sırada oturduğunun detaylı haritalanması.
+- **Akademik Takvim Planlama:** Hocalar için ders programı, sınav günleri ve genel takvim oluşturma süreçlerini kolaylaştıran altyapı.
 
 ## 🛠️ Kullanılan Teknolojiler
 
-- **Backend:** Laravel (PHP)
-- **Frontend:** Laravel Blade, HTML/CSS, JavaScript
-- **Veritabanı:** MySQL / PostgreSQL
-- **Yayınlama (Deployment):** Render
+- **Ana Dil:** Python 3
+- **Veri İşleme:** Pandas (Ders programı, öğrenci listeleri ve takvim verilerinin hızlı analizi için)
 
-## ⚙️ Kurulum ve Çalıştırma (Yerel Ortam)
+## ⚙️ Kurulum ve Çalıştırma
 
-Projeyi bilgisayarınızda çalıştırmak için aşağıdaki komutları sırayla terminalinizde çalıştırın:
+Projeyi bilgisayarınızda çalıştırmak için aşağıdaki komutları tek seferde kopyalayıp terminalinizde çalıştırın:
 
-git clone [https://github.com/EchoofWukong/yalova-cv-sistemi.git](https://github.com/EchoofWukong/yalova-cv-sistemi.git)
 ```bash
-cd yalova-cv-sistemi
-composer install
-cp .env.example .env
-php artisan key:generate
-php artisan migrate
-php artisan serve
+git clone [https://github.com/EchoofWukong/akilli-egitim-takvimi.git](https://github.com/EchoofWukong/akilli-egitim-takvimi.git)
+cd akilli-egitim-takvimi
+pip install pandas
+python main.py
